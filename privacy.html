@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chính sách quyền riêng tư — Chặn Đầu Số</title>
+  <meta name="description" content="Chính sách quyền riêng tư của ứng dụng Chặn Đầu Số (vn.nphtech.chandauso). Ứng dụng hoạt động hoàn toàn trên thiết bị và không thu thập dữ liệu cá nhân." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L20 5.4V11.2C20 16.5 16.6 20.9 12 22.3C7.4 20.9 4 16.5 4 11.2V5.4L12 2Z" fill="#fff"/>
+            <path d="M9 9L15 15M15 9L9 15" stroke="#E03E3E" stroke-width="2.3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>Chặn Đầu Số</span>
+      </a>
+      <nav class="nav">
+        <a href="/">Trang chủ</a>
+        <a href="support.html">Hỗ trợ</a>
+        <a class="active" href="privacy.html">Quyền riêng tư</a>
+        <a href="terms.html">Điều khoản</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc-wrap">
+    <h1>Chính sách quyền riêng tư</h1>
+    <div class="doc-meta">Cập nhật lần cuối: 23/12/2026 • Đơn vị phát triển: NPHTech • Mã ứng dụng Android: <code>vn.nphtech.chandauso</code></div>
+
+    <p>
+      Ứng dụng <strong>Chặn Đầu Số</strong> được thiết kế theo nguyên tắc <strong>bảo vệ quyền riêng tư ngay từ đầu</strong>: mọi thao tác kiểm tra và chặn cuộc gọi diễn ra <strong>hoàn toàn trên thiết bị của bạn</strong>.
+    </p>
+
+    <h2>1. Dữ liệu chúng tôi thu thập</h2>
+    <p><strong>Chúng tôi KHÔNG thu thập, lưu trữ trên máy chủ, bán hoặc chia sẻ bất kỳ dữ liệu cá nhân nào của bạn.</strong></p>
+    <ul>
+      <li>Không yêu cầu đăng ký tài khoản, không thu thập email, họ tên hay vị trí.</li>
+      <li>Không tải danh sách số điện thoại, danh bạ hay lịch sử cuộc gọi lên Internet.</li>
+      <li>Không tích hợp SDK quảng cáo hay theo dõi hành vi người dùng (analytics).</li>
+      <li>Không ghi âm cuộc gọi dưới bất kỳ hình thức nào.</li>
+    </ul>
+
+    <h2>2. Dữ liệu lưu cục bộ trên điện thoại của bạn</h2>
+    <p>Ứng dụng chỉ lưu các thông tin do chính bạn nhập hoặc phát sinh trực tiếp trên máy để thực hiện chức năng chặn cuộc gọi:</p>
+    <ul>
+      <li>Danh sách đầu số bạn muốn chặn (ví dụ: <code>028</code>) và tên gợi nhớ.</li>
+      <li>Danh sách số điện thoại được phép gọi (ngoại lệ).</li>
+      <li>Trên Android: lịch sử tối đa 500 cuộc gọi đã bị ứng dụng chặn để bạn xem lại và cho phép gọi lại nếu cần.</li>
+      <li>Các tùy chọn cài đặt (bật/tắt chặn, ẩn thông báo cuộc gọi nhỡ, ẩn khỏi nhật ký máy).</li>
+    </ul>
+    <p>Bạn có thể xóa dữ liệu bất kỳ lúc nào bằng nút <strong>Xóa</strong> / <strong>Xóa hết</strong> trong ứng dụng, hoặc xóa dữ liệu/gỡ cài đặt ứng dụng khỏi điện thoại.</p>
+
+    <h2>3. Quyền hệ thống mà ứng dụng sử dụng</h2>
+    <ul>
+      <li><strong>Android — Vai trò sàng lọc cuộc gọi (<code>CallScreeningService</code> / <code>ROLE_CALL_SCREENING</code>):</strong> Hệ điều hành Android chỉ chuyển số điện thoại đang gọi đến cho ứng dụng tại thời điểm có cuộc gọi để quyết định chặn hay cho qua. Ứng dụng <strong>không</strong> xin quyền <code>READ_CALL_LOG</code>, <code>READ_CONTACTS</code>, <code>RECORD_AUDIO</code> hay quyền Internet.</li>
+      <li><strong>iOS — CallKit (<code>CXCallDirectoryProvider</code>):</strong> Tiện ích Call Directory nạp danh sách số cần chặn trực tiếp vào hệ thống Điện thoại của iOS qua vùng lưu trữ App Group nội bộ trên máy.</li>
+    </ul>
+
+    <h2>4. Tuân thủ pháp luật Việt Nam</h2>
+    <p>
+      Chính sách này được xây dựng phù hợp với <strong>Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15</strong> (có hiệu lực từ 01/01/2026) và <strong>Nghị định 91/2020/NĐ-CP</strong> về chống cuộc gọi rác. Vì ứng dụng không thu thập hay truyền dữ liệu cá nhân ra ngoài thiết bị, quyền kiểm soát dữ liệu thuộc hoàn toàn về người dùng.
+    </p>
+
+    <h2>5. Bảo vệ trẻ em</h2>
+    <p>Ứng dụng không thu thập bất kỳ dữ liệu cá nhân nào từ bất kỳ đối tượng người dùng nào, bao gồm trẻ em dưới 13 tuổi.</p>
+
+    <h2>6. Thay đổi chính sách</h2>
+    <p>Nếu trong tương lai có bản cập nhật bổ sung tính năng cần kết nối mạng hoặc xử lý dữ liệu, chúng tôi sẽ cập nhật trang này trước khi phát hành và thông báo rõ ràng để người dùng quyết định đồng ý hoặc từ chối.</p>
+
+    <h2>7. Liên hệ</h2>
+    <p>Nếu có câu hỏi về quyền riêng tư, vui lòng liên hệ: <a href="mailto:support@nphtech.io.vn">support@nphtech.io.vn</a>.</p>
+
+    <hr style="border: 0; border-top: 1px solid var(--line); margin: 32px 0;" />
+
+    <h2>English Summary (for Google Play / App Store Review)</h2>
+    <p>
+      <strong>Chặn Đầu Số</strong> (<code>vn.nphtech.chandauso</code>) is an offline-only call screening utility developed by NPHTech.
+      The app does <strong>not</strong> collect, transmit, sell, or share any personal data, contacts, call logs, location data, or audio.
+    </p>
+    <ul>
+      <li>All block rules, allowlist entries, and blocked-call history (Android only, up to 500 entries) are stored locally on the user's device.</li>
+      <li>On Android, call blocking uses the official <code>CallScreeningService</code> API (<code>ROLE_CALL_SCREENING</code>) without requesting <code>READ_CALL_LOG</code>, <code>READ_CONTACTS</code>, or <code>RECORD_AUDIO</code>.</li>
+      <li>Users can delete all local data anytime inside the app or by uninstalling it.</li>
+      <li>Privacy contact: <a href="mailto:support@nphtech.io.vn">support@nphtech.io.vn</a>.</li>
+    </ul>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 NPHTech — Ứng dụng Chặn Đầu Số</div>
+      <div class="footer-links">
+        <a href="/">Trang chủ</a>
+        <a href="terms.html">Điều khoản sử dụng</a>
+        <a href="support.html">Hỗ trợ</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
