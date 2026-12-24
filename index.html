@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chặn Đầu Số — Tự động chặn cuộc gọi làm phiền theo đầu số</title>
-  <meta name="description" content="Chỉ cần thêm đầu số như 028, 024 hoặc 1900, ứng dụng tự động chặn mọi cuộc gọi bắt đầu bằng đầu số đó. Chạy hoàn toàn trên máy, không thu thập dữ liệu." />
+  <title>Chặn Đầu Số / Prefix Blocker — Block Spam Calls by Prefix</title>
+  <meta name="description" content="Add a prefix like 028, 800, or 0800 to automatically block unwanted calls starting with it. 100% on-device, zero data collection. Chặn cuộc gọi rác theo đầu số." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -17,13 +17,17 @@
             <path d="M9 9L15 15M15 9L9 15" stroke="#E03E3E" stroke-width="2.3" stroke-linecap="round"/>
           </svg>
         </span>
-        <span>Chặn Đầu Số</span>
+        <span data-i18n="brand">Chặn Đầu Số</span>
       </a>
-      <nav class="nav" aria-label="Điều hướng chính">
-        <a href="#tinh-nang">Cách dùng</a>
-        <a href="#man-hinh">Giao diện</a>
-        <a href="support.html">Hỗ trợ</a>
-        <a href="privacy.html">Quyền riêng tư</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#tinh-nang" data-i18n="nav_how">Cách dùng</a>
+        <a href="#man-hinh" data-i18n="nav_screens">Giao diện</a>
+        <a href="support.html" data-i18n="nav_support">Hỗ trợ</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Quyền riêng tư</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="vi" class="active">VI</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
       </nav>
     </div>
   </header>
@@ -32,24 +36,24 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="pill">✓ Chạy 100% trên máy • Không thu thập dữ liệu</span>
-          <h1>Chỉ cần nhập 028.<br />Hết ngay cuộc gọi làm phiền.</h1>
-          <p class="lead">
+          <span class="pill" data-i18n="hero_pill">✓ Chạy 100% trên máy • Không thu thập dữ liệu</span>
+          <h1 data-i18n-html="hero_title">Chỉ cần nhập 028.<br />Hết ngay cuộc gọi làm phiền.</h1>
+          <p class="lead" data-i18n-html="hero_lead">
             <strong>Chặn Đầu Số</strong> giúp anh/chị chặn tự động mọi số điện thoại bắt đầu bằng một đầu số cụ thể như <strong>028</strong>, <strong>024</strong> hay <strong>1900</strong>. Giao diện chữ to, dễ hiểu, ai cũng dùng được ngay.
           </p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=vn.nphtech.chandauso&hl=vi" target="_blank" rel="noopener">Tải trên Google Play</a>
-            <a class="btn btn-secondary" href="#huong-dan">Xem cách cài đặt</a>
+            <a id="play-cta" class="btn btn-primary" href="https://play.google.com/store/apps/details?id=vn.nphtech.chandauso&hl=vi" target="_blank" rel="noopener" data-i18n="cta_play">Tải trên Google Play</a>
+            <a class="btn btn-secondary" href="#huong-dan" data-i18n="cta_guide">Xem cách cài đặt</a>
           </div>
           <div class="hero-notes">
-            <span>✓ Không cần tạo tài khoản</span>
-            <span>✓ Không đọc danh bạ</span>
-            <span>✓ Không gửi dữ liệu ra ngoài</span>
+            <span data-i18n="note_no_account">✓ Không cần tạo tài khoản</span>
+            <span data-i18n="note_no_contacts">✓ Không đọc danh bạ</span>
+            <span data-i18n="note_no_upload">✓ Không gửi dữ liệu ra ngoài</span>
           </div>
         </div>
         <div>
           <div class="phone-frame">
-            <img src="assets/screen-home.jpg" alt="Màn hình chính ứng dụng Chặn Đầu Số đang bật chặn đầu số 028" />
+            <img src="assets/screen-home.jpg" alt="Prefix Blocker home screen" />
           </div>
         </div>
       </div>
@@ -58,24 +62,24 @@
     <section id="tinh-nang">
       <div class="container">
         <div class="section-head">
-          <h2>Đơn giản chỉ với 3 bước</h2>
-          <p>Không cài đặt phức tạp, không cần rành công nghệ.</p>
+          <h2 data-i18n="steps_title">Đơn giản chỉ với 3 bước</h2>
+          <p data-i18n="steps_sub">Không cài đặt phức tạp, không cần rành công nghệ.</p>
         </div>
         <div class="grid-3">
           <div class="card">
             <div class="step-num">1</div>
-            <h3>Bật quyền chặn</h3>
-            <p>Mở ứng dụng, bấm nút <strong>Bật quyền chặn cuộc gọi</strong> một lần duy nhất để điện thoại cho phép tự động lọc cuộc gọi đến.</p>
+            <h3 data-i18n="step1_title">Bật quyền chặn</h3>
+            <p data-i18n-html="step1_body">Mở ứng dụng, bấm nút <strong>Bật quyền chặn cuộc gọi</strong> một lần duy nhất để điện thoại cho phép tự động lọc cuộc gọi đến.</p>
           </div>
           <div class="card">
             <div class="step-num">2</div>
-            <h3>Nhập đầu số</h3>
-            <p>Bấm <strong>Thêm số cần chặn</strong> rồi nhập ví dụ <strong>028</strong> (hoặc chạm nhanh nút TP.HCM, Hà Nội, Tổng đài).</p>
+            <h3 data-i18n="step2_title">Nhập đầu số</h3>
+            <p data-i18n-html="step2_body">Bấm <strong>Thêm số cần chặn</strong> rồi nhập ví dụ <strong>028</strong> (hoặc chạm nhanh gợi ý theo quốc gia của bạn).</p>
           </div>
           <div class="card">
             <div class="step-num">3</div>
-            <h3>Yên tâm nghe máy</h3>
-            <p>Mọi cuộc gọi trùng đầu số sẽ tự động bị chặn, kể cả dạng <strong>+8428</strong>. Số người quen vẫn có thể thêm vào mục <strong>Cho phép</strong>.</p>
+            <h3 data-i18n="step3_title">Yên tâm nghe máy</h3>
+            <p data-i18n-html="step3_body">Mọi cuộc gọi trùng đầu số sẽ tự động bị chặn, kể cả dạng <strong>+8428</strong>. Số người quen vẫn có thể thêm vào mục <strong>Cho phép</strong>.</p>
           </div>
         </div>
       </div>
@@ -84,29 +88,29 @@
     <section id="man-hinh">
       <div class="container">
         <div class="section-head">
-          <h2>Giao diện gọn gàng, thân thiện</h2>
-          <p>Ảnh chụp thực tế từ ứng dụng trên Android.</p>
+          <h2 data-i18n="shots_title">Giao diện gọn gàng, thân thiện</h2>
+          <p data-i18n="shots_sub">Ảnh chụp thực tế từ ứng dụng trên Android.</p>
         </div>
         <div class="grid-4">
           <div class="shot-card">
-            <img src="assets/screen-home.jpg" alt="Màn hình Chặn" />
-            <strong>Màn hình chính</strong>
-            <span>Bật/tắt nhanh một chạm</span>
+            <img src="assets/screen-home.jpg" alt="Block screen" />
+            <strong data-i18n="shot1_title">Màn hình chính</strong>
+            <span data-i18n="shot1_sub">Bật/tắt nhanh một chạm</span>
           </div>
           <div class="shot-card">
-            <img src="assets/screen-add.jpg" alt="Khung thêm đầu số" />
-            <strong>Thêm nhanh</strong>
-            <span>Có sẵn gợi ý 028, 024, 1900</span>
+            <img src="assets/screen-add.jpg" alt="Add prefix sheet" />
+            <strong data-i18n="shot2_title">Thêm nhanh</strong>
+            <span data-i18n="shot2_sub">Có sẵn gợi ý 15 quốc gia</span>
           </div>
           <div class="shot-card">
-            <img src="assets/screen-history.jpg" alt="Lịch sử cuộc gọi đã chặn" />
-            <strong>Đã chặn</strong>
-            <span>Xem lại & cho phép gọi lại</span>
+            <img src="assets/screen-history.jpg" alt="Blocked history" />
+            <strong data-i18n="shot3_title">Đã chặn</strong>
+            <span data-i18n="shot3_sub">Xem lại &amp; cho phép gọi lại</span>
           </div>
           <div class="shot-card">
-            <img src="assets/screen-allow.jpg" alt="Danh sách số được phép gọi" />
-            <strong>Cho phép</strong>
-            <span>Không lỡ số người quen</span>
+            <img src="assets/screen-allow.jpg" alt="Allowlist" />
+            <strong data-i18n="shot4_title">Cho phép</strong>
+            <span data-i18n="shot4_sub">Không lỡ số người quen</span>
           </div>
         </div>
       </div>
@@ -116,16 +120,16 @@
       <div class="container">
         <div class="privacy-band">
           <div>
-            <h2>Tôn trọng tuyệt đối quyền riêng tư</h2>
-            <p>
+            <h2 data-i18n="priv_title">Tôn trọng tuyệt đối quyền riêng tư</h2>
+            <p data-i18n="priv_body">
               Toàn bộ danh sách đầu số và lịch sử cuộc gọi đã chặn được lưu trực tiếp trên điện thoại của anh/chị. Ứng dụng không có máy chủ thu thập dữ liệu, không quảng cáo và không ghi âm cuộc gọi.
             </p>
           </div>
           <div class="trust-list">
-            <div>✓ Không yêu cầu quyền đọc danh bạ</div>
-            <div>✓ Không yêu cầu quyền đọc nhật ký cuộc gọi</div>
-            <div>✓ Không tải số điện thoại lên máy chủ</div>
-            <div>✓ Tuân thủ Luật Bảo vệ dữ liệu cá nhân VN</div>
+            <div data-i18n="trust1">✓ Không yêu cầu quyền đọc danh bạ</div>
+            <div data-i18n="trust2">✓ Không yêu cầu quyền đọc nhật ký cuộc gọi</div>
+            <div data-i18n="trust3">✓ Không tải số điện thoại lên máy chủ</div>
+            <div data-i18n="trust4">✓ Hỗ trợ 15 quốc gia &amp; mã vùng</div>
           </div>
         </div>
       </div>
@@ -134,22 +138,22 @@
     <section id="huong-dan">
       <div class="container">
         <div class="section-head">
-          <h2>Hỗ trợ nền tảng</h2>
-          <p>Minh bạch về cách hoạt động trên từng hệ điều hành.</p>
+          <h2 data-i18n="plat_title">Hỗ trợ nền tảng</h2>
+          <p data-i18n="plat_sub">Minh bạch về cách hoạt động trên từng hệ điều hành.</p>
         </div>
         <div class="grid-2">
           <div class="card">
-            <h3>Android (Đã có trên Google Play)</h3>
-            <p>Sử dụng dịch vụ sàng lọc cuộc gọi chính thức của Android (<code>CallScreeningService</code>). Chặn trực tiếp mọi đầu số tùy ý như <strong>028</strong>, <strong>024</strong>, <strong>1900</strong> hoàn toàn offline, kèm lịch sử cuộc gọi đã chặn ngay trong ứng dụng.</p>
-            <p style="margin-top: 12px;"><a href="https://play.google.com/store/apps/details?id=vn.nphtech.chandauso&hl=vi" target="_blank" rel="noopener"><strong>→ Mở trên Google Play Store</strong></a></p>
+            <h3 data-i18n="android_title">Android (Đã có trên Google Play)</h3>
+            <p data-i18n-html="android_body">Sử dụng dịch vụ sàng lọc cuộc gọi chính thức của Android (<code>CallScreeningService</code>). Chặn trực tiếp mọi đầu số tùy ý như <strong>028</strong>, <strong>800</strong>, <strong>0800</strong> hoàn toàn offline, kèm lịch sử cuộc gọi đã chặn ngay trong ứng dụng.</p>
+            <p style="margin-top: 12px;"><a id="play-link" href="https://play.google.com/store/apps/details?id=vn.nphtech.chandauso&hl=vi" target="_blank" rel="noopener"><strong data-i18n="android_link">→ Mở trên Google Play Store</strong></a></p>
           </div>
           <div class="card">
-            <h3>iOS (iPhone)</h3>
-            <p>Sử dụng tiện ích CallKit chính thức của Apple. Do giới hạn của iOS không hỗ trợ chặn wildcard đầu số quá rộng như 028 (100 triệu số), phiên bản iOS hỗ trợ chặn dải số hẹp hơn (ví dụ <strong>0287300</strong>) hoặc danh sách số cụ thể được thêm vào.</p>
+            <h3 data-i18n="ios_title">iOS (iPhone)</h3>
+            <p data-i18n-html="ios_body">Sử dụng tiện ích CallKit chính thức của Apple. Do giới hạn của iOS không hỗ trợ chặn wildcard đầu số quá rộng, phiên bản iOS hỗ trợ chặn dải số hẹp hơn (ví dụ <strong>0287300</strong>, <strong>800555</strong>) hoặc danh sách số cụ thể được thêm vào.</p>
           </div>
         </div>
 
-        <div class="notice" style="margin-top: 20px;">
+        <div class="notice" style="margin-top: 20px;" data-i18n-html="notice_body">
           <strong>Lưu ý quan trọng:</strong> Khi chặn đầu số máy bàn rộng như <strong>028</strong> hoặc <strong>024</strong>, cuộc gọi từ ngân hàng, bệnh viện, công ty hoặc cơ quan nhà nước dùng đầu số đó cũng có thể bị chặn. Anh/chị nên thêm các số quan trọng vào tab <strong>Cho phép</strong> để không bỏ lỡ cuộc gọi cần thiết.
         </div>
       </div>
@@ -158,24 +162,24 @@
     <section>
       <div class="container" style="max-width: 780px;">
         <div class="section-head">
-          <h2>Câu hỏi thường gặp</h2>
+          <h2 data-i18n="faq_title">Câu hỏi thường gặp</h2>
         </div>
         <div class="card">
           <details class="faq-item" open>
-            <summary>Tôi nhập 028 thì số hiện +84 28 có bị chặn không?</summary>
-            <p>Có. Ứng dụng tự động nhận diện cả dạng 028, +8428, 8428 và 008428.</p>
+            <summary data-i18n="faq1_q">Tôi nhập 028 (hoặc 800) thì số hiện +84 28 (hoặc +1 800) có bị chặn không?</summary>
+            <p data-i18n="faq1_a">Có. Ứng dụng tự động nhận diện cả định dạng trong nước lẫn mã quốc tế của 15 quốc gia được hỗ trợ (VN, US/CA, UK, AU, SG, TH, JP, KR, MY, PH, ID, IN, TW, DE, FR).</p>
           </details>
           <details class="faq-item">
-            <summary>Có bị lỡ cuộc gọi từ công ty dùng số 028 không?</summary>
-            <p>Chỉ cần thêm số điện thoại công ty vào tab <strong>Cho phép</strong> (hoặc bấm <strong>Cho phép số này gọi lại</strong> trong mục <strong>Đã chặn</strong>), số đó sẽ luôn đổ chuông bình thường.</p>
+            <summary data-i18n="faq2_q">Có bị lỡ cuộc gọi từ công ty dùng chung đầu số không?</summary>
+            <p data-i18n-html="faq2_a">Chỉ cần thêm số điện thoại công ty vào tab <strong>Cho phép</strong> (hoặc bấm <strong>Cho phép số này gọi lại</strong> trong mục <strong>Đã chặn</strong>), số đó sẽ luôn đổ chuông bình thường.</p>
           </details>
           <details class="faq-item">
-            <summary>Ứng dụng có thu thập danh bạ hay lịch sử cuộc gọi của tôi không?</summary>
-            <p>Không. Ứng dụng không xin quyền danh bạ, không xin quyền đọc nhật ký cuộc gọi của máy và không gửi bất kỳ dữ liệu nào lên Internet.</p>
+            <summary data-i18n="faq3_q">Ứng dụng có thu thập danh bạ hay lịch sử cuộc gọi của tôi không?</summary>
+            <p data-i18n="faq3_a">Không. Ứng dụng không xin quyền danh bạ, không xin quyền đọc nhật ký cuộc gọi của máy và không gửi bất kỳ dữ liệu nào lên Internet.</p>
           </details>
           <details class="faq-item">
-            <summary>Tôi muốn tạm ngừng chặn khi đang chờ giao hàng hoặc cuộc gọi quan trọng?</summary>
-            <p>Chỉ cần gạt công tắc ở thẻ xanh <strong>Đang bật chặn</strong> trên đầu màn hình chính. Khi cần bật lại, gạt công tắc thêm một lần nữa.</p>
+            <summary data-i18n="faq4_q">Tôi muốn tạm ngừng chặn khi đang chờ giao hàng hoặc cuộc gọi quan trọng?</summary>
+            <p data-i18n-html="faq4_a">Chỉ cần gạt công tắc ở thẻ xanh trên đầu màn hình chính. Khi cần bật lại, gạt công tắc thêm một lần nữa.</p>
           </details>
         </div>
       </div>
@@ -184,14 +188,183 @@
 
   <footer>
     <div class="container footer-inner">
-      <div>© 2026 NPHTech — Ứng dụng Chặn Đầu Số</div>
+      <div data-i18n="footer_copy">© 2026 NPHTech — Ứng dụng Chặn Đầu Số</div>
       <div class="footer-links">
-        <a href="privacy.html">Chính sách quyền riêng tư</a>
-        <a href="terms.html">Điều khoản sử dụng</a>
-        <a href="support.html">Hỗ trợ</a>
+        <a href="privacy.html" data-i18n="footer_privacy">Chính sách quyền riêng tư</a>
+        <a href="terms.html" data-i18n="footer_terms">Điều khoản sử dụng</a>
+        <a href="support.html" data-i18n="footer_support">Hỗ trợ</a>
         <a href="mailto:nguyenphihung3800@gmail.com">nguyenphihung3800@gmail.com</a>
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      const COPY = {
+        vi: {
+          title: "Chặn Đầu Số — Tự động chặn cuộc gọi làm phiền theo đầu số",
+          brand: "Chặn Đầu Số",
+          nav_how: "Cách dùng",
+          nav_screens: "Giao diện",
+          nav_support: "Hỗ trợ",
+          nav_privacy: "Quyền riêng tư",
+          hero_pill: "✓ Chạy 100% trên máy • Không thu thập dữ liệu",
+          hero_title: "Chỉ cần nhập 028.<br />Hết ngay cuộc gọi làm phiền.",
+          hero_lead: "<strong>Chặn Đầu Số</strong> giúp anh/chị chặn tự động mọi số điện thoại bắt đầu bằng một đầu số cụ thể như <strong>028</strong>, <strong>024</strong> hay <strong>1900</strong>. Hỗ trợ 15 quốc gia, giao diện chữ to, dễ dùng.",
+          cta_play: "Tải trên Google Play",
+          cta_guide: "Xem cách cài đặt",
+          note_no_account: "✓ Không cần tạo tài khoản",
+          note_no_contacts: "✓ Không đọc danh bạ",
+          note_no_upload: "✓ Không gửi dữ liệu ra ngoài",
+          steps_title: "Đơn giản chỉ với 3 bước",
+          steps_sub: "Không cài đặt phức tạp, không cần rành công nghệ.",
+          step1_title: "Bật quyền chặn",
+          step1_body: "Mở ứng dụng, bấm nút <strong>Bật quyền chặn cuộc gọi</strong> một lần duy nhất để điện thoại cho phép tự động lọc cuộc gọi đến.",
+          step2_title: "Nhập đầu số",
+          step2_body: "Bấm <strong>Thêm số cần chặn</strong> rồi nhập ví dụ <strong>028</strong> (hoặc chạm nhanh gợi ý theo quốc gia của bạn).",
+          step3_title: "Yên tâm nghe máy",
+          step3_body: "Mọi cuộc gọi trùng đầu số sẽ tự động bị chặn, kể cả dạng <strong>+8428</strong>. Số người quen vẫn có thể thêm vào mục <strong>Cho phép</strong>.",
+          shots_title: "Giao diện gọn gàng, thân thiện",
+          shots_sub: "Ảnh chụp thực tế từ ứng dụng trên Android.",
+          shot1_title: "Màn hình chính",
+          shot1_sub: "Bật/tắt nhanh một chạm",
+          shot2_title: "Thêm nhanh",
+          shot2_sub: "Có sẵn gợi ý 15 quốc gia",
+          shot3_title: "Đã chặn",
+          shot3_sub: "Xem lại & cho phép gọi lại",
+          shot4_title: "Cho phép",
+          shot4_sub: "Không lỡ số người quen",
+          priv_title: "Tôn trọng tuyệt đối quyền riêng tư",
+          priv_body: "Toàn bộ danh sách đầu số và lịch sử cuộc gọi đã chặn được lưu trực tiếp trên điện thoại của anh/chị. Ứng dụng không có máy chủ thu thập dữ liệu, không quảng cáo và không ghi âm cuộc gọi.",
+          trust1: "✓ Không yêu cầu quyền đọc danh bạ",
+          trust2: "✓ Không yêu cầu quyền đọc nhật ký cuộc gọi",
+          trust3: "✓ Không tải số điện thoại lên máy chủ",
+          trust4: "✓ Hỗ trợ 15 quốc gia & mã vùng",
+          plat_title: "Hỗ trợ nền tảng",
+          plat_sub: "Minh bạch về cách hoạt động trên từng hệ điều hành.",
+          android_title: "Android (Đã có trên Google Play)",
+          android_body: "Sử dụng dịch vụ sàng lọc cuộc gọi chính thức của Android (<code>CallScreeningService</code>). Chặn trực tiếp mọi đầu số tùy ý như <strong>028</strong>, <strong>800</strong>, <strong>0800</strong> hoàn toàn offline, kèm lịch sử cuộc gọi đã chặn ngay trong ứng dụng.",
+          android_link: "→ Mở trên Google Play Store",
+          ios_title: "iOS (iPhone)",
+          ios_body: "Sử dụng tiện ích CallKit chính thức của Apple. Do giới hạn của iOS không hỗ trợ chặn wildcard đầu số quá rộng, phiên bản iOS hỗ trợ chặn dải số hẹp hơn (ví dụ <strong>0287300</strong>, <strong>800555</strong>) hoặc danh sách số cụ thể được thêm vào.",
+          notice_body: "<strong>Lưu ý quan trọng:</strong> Khi chặn đầu số máy bàn rộng như <strong>028</strong> hoặc <strong>024</strong>, cuộc gọi từ ngân hàng, bệnh viện, công ty hoặc cơ quan nhà nước dùng đầu số đó cũng có thể bị chặn. Anh/chị nên thêm các số quan trọng vào tab <strong>Cho phép</strong> để không bỏ lỡ cuộc gọi cần thiết.",
+          faq_title: "Câu hỏi thường gặp",
+          faq1_q: "Tôi nhập 028 (hoặc 800) thì số hiện +84 28 (hoặc +1 800) có bị chặn không?",
+          faq1_a: "Có. Ứng dụng tự động nhận diện cả định dạng trong nước lẫn mã quốc tế của 15 quốc gia được hỗ trợ (VN, US/CA, UK, AU, SG, TH, JP, KR, MY, PH, ID, IN, TW, DE, FR).",
+          faq2_q: "Có bị lỡ cuộc gọi từ công ty dùng chung đầu số không?",
+          faq2_a: "Chỉ cần thêm số điện thoại công ty vào tab <strong>Cho phép</strong> (hoặc bấm <strong>Cho phép số này gọi lại</strong> trong mục <strong>Đã chặn</strong>), số đó sẽ luôn đổ chuông bình thường.",
+          faq3_q: "Ứng dụng có thu thập danh bạ hay lịch sử cuộc gọi của tôi không?",
+          faq3_a: "Không. Ứng dụng không xin quyền danh bạ, không xin quyền đọc nhật ký cuộc gọi của máy và không gửi bất kỳ dữ liệu nào lên Internet.",
+          faq4_q: "Tôi muốn tạm ngừng chặn khi đang chờ giao hàng hoặc cuộc gọi quan trọng?",
+          faq4_a: "Chỉ cần gạt công tắc ở thẻ xanh trên đầu màn hình chính. Khi cần bật lại, gạt công tắc thêm một lần nữa.",
+          footer_copy: "© 2026 NPHTech — Ứng dụng Chặn Đầu Số",
+          footer_privacy: "Chính sách quyền riêng tư",
+          footer_terms: "Điều khoản sử dụng",
+          footer_support: "Hỗ trợ",
+          play_url: "https://play.google.com/store/apps/details?id=vn.nphtech.chandauso&hl=vi"
+        },
+        en: {
+          title: "Prefix Blocker — Block Spam Calls by Prefix",
+          brand: "Prefix Blocker",
+          nav_how: "How it works",
+          nav_screens: "Preview",
+          nav_support: "Support",
+          nav_privacy: "Privacy",
+          hero_pill: "✓ 100% On-device • Zero Data Collection",
+          hero_title: "Just add a prefix.<br />Silence spam calls instantly.",
+          hero_lead: "<strong>Prefix Blocker</strong> automatically rejects every incoming call starting with a prefix you choose — like <strong>800</strong>, <strong>0800</strong>, or <strong>028</strong>. Supports 15 country dial formats with a clean, senior-friendly interface.",
+          cta_play: "Get it on Google Play",
+          cta_guide: "See setup guide",
+          note_no_account: "✓ No account required",
+          note_no_contacts: "✓ No contacts access",
+          note_no_upload: "✓ Nothing leaves your phone",
+          steps_title: "Simple 3-step setup",
+          steps_sub: "No complicated rules or technical knowledge needed.",
+          step1_title: "Enable call screening",
+          step1_body: "Open the app and tap <strong>Enable call blocking</strong> once to let your phone filter incoming calls automatically.",
+          step2_title: "Add a prefix",
+          step2_body: "Tap <strong>Add prefix to block</strong> and enter e.g. <strong>800</strong> or <strong>028</strong> (or pick a quick preset for your country).",
+          step3_title: "Answer with peace of mind",
+          step3_body: "Any call matching that prefix is blocked — including international formats like <strong>+1 800</strong> or <strong>+84 28</strong>. Add trusted numbers to <strong>Allow</strong>.",
+          shots_title: "Clean, effortless interface",
+          shots_sub: "Real screenshots from the Android app.",
+          shot1_title: "Block home",
+          shot1_sub: "One-tap protection toggle",
+          shot2_title: "Quick add",
+          shot2_sub: "Presets for 15 countries",
+          shot3_title: "Blocked log",
+          shot3_sub: "Review & allow back",
+          shot4_title: "Allowlist",
+          shot4_sub: "Never miss trusted callers",
+          priv_title: "Privacy by design",
+          priv_body: "Your prefix list and blocked call history stay strictly on your device. There are no tracking servers, no ads, no analytics, and no call recording.",
+          trust1: "✓ Never reads your contacts",
+          trust2: "✓ Never reads system call logs",
+          trust3: "✓ Zero server uploads",
+          trust4: "✓ 15 country dial formats supported",
+          plat_title: "Platform support",
+          plat_sub: "Transparent about how blocking works on each OS.",
+          android_title: "Android (Live on Google Play)",
+          android_body: "Uses Android's official <code>CallScreeningService</code> API. Blocks any custom prefix length like <strong>800</strong>, <strong>0800</strong>, or <strong>028</strong> 100% offline with an in-app blocked history.",
+          android_link: "→ Open on Google Play Store",
+          ios_title: "iOS (iPhone)",
+          ios_body: "Uses Apple's official CallKit Call Directory extension. Because iOS does not allow broad wildcard prefixes, the iOS version supports narrower ranges (e.g., <strong>0287300</strong>, <strong>800555</strong>) or exact numbers.",
+          notice_body: "<strong>Important:</strong> When blocking a broad area or toll-free prefix, legitimate callers (banks, hospitals, deliveries) sharing that prefix may also be blocked. Add important numbers to your <strong>Allow</strong> tab so they always ring.",
+          faq_title: "Frequently asked questions",
+          faq1_q: "If I add 800 (or 028), are +1 800 (or +84 28) calls blocked too?",
+          faq1_a: "Yes. The app automatically normalizes both national and international formats across 15 supported countries (US/CA, UK, AU, SG, VN, TH, JP, KR, MY, PH, ID, IN, TW, DE, FR).",
+          faq2_q: "What if my office or bank shares a blocked prefix?",
+          faq2_a: "Simply add that number to the <strong>Allow</strong> tab (or tap <strong>Allow this number</strong> inside <strong>Blocked</strong>) and it will always ring normally.",
+          faq3_q: "Does the app collect my contacts or call history?",
+          faq3_a: "No. It never requests contacts or call-log permissions and sends zero data over the Internet.",
+          faq4_q: "How do I pause blocking while waiting for a delivery?",
+          faq4_a: "Just toggle the switch on the green status card at the top of the home screen.",
+          footer_copy: "© 2026 NPHTech — Prefix Blocker",
+          footer_privacy: "Privacy Policy",
+          footer_terms: "Terms of Use",
+          footer_support: "Support",
+          play_url: "https://play.google.com/store/apps/details?id=vn.nphtech.chandauso&hl=en"
+        }
+      };
+
+      function applyLang(lang) {
+        const dict = COPY[lang] || COPY.en;
+        document.documentElement.lang = lang;
+        document.title = dict.title;
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key] !== undefined) el.textContent = dict[key];
+        });
+        document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+          const key = el.getAttribute("data-i18n-html");
+          if (dict[key] !== undefined) el.innerHTML = dict[key];
+        });
+        const playCta = document.getElementById("play-cta");
+        const playLink = document.getElementById("play-link");
+        if (playCta) playCta.href = dict.play_url;
+        if (playLink) playLink.href = dict.play_url;
+        document.querySelectorAll(".lang-switch button").forEach((btn) => {
+          btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+        });
+        try { localStorage.setItem("pb_lang", lang); } catch (_) {}
+      }
+
+      document.querySelectorAll(".lang-switch button").forEach((btn) => {
+        btn.addEventListener("click", () => applyLang(btn.getAttribute("data-lang")));
+      });
+
+      let initial = "vi";
+      try {
+        const saved = localStorage.getItem("pb_lang");
+        if (saved === "vi" || saved === "en") {
+          initial = saved;
+        } else {
+          const navLang = (navigator.language || "en").toLowerCase();
+          initial = navLang.startsWith("vi") ? "vi" : "en";
+        }
+      } catch (_) {}
+      applyLang(initial);
+    })();
+  </script>
 </body>
 </html>
