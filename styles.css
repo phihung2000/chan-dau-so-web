@@ -22,6 +22,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
@@ -31,6 +32,7 @@ body {
   background: var(--bg);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 
 img {
@@ -67,7 +69,8 @@ a:hover {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  height: 68px;
+  min-height: 68px;
+  padding: 10px 0;
 }
 
 .brand {
@@ -77,6 +80,8 @@ a:hover {
   font-weight: 800;
   font-size: 18px;
   color: var(--ink);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .brand:hover {
@@ -90,6 +95,7 @@ a:hover {
   background: var(--blue);
   display: grid;
   place-items: center;
+  flex-shrink: 0;
   box-shadow: 0 4px 12px rgba(26, 109, 255, 0.28);
 }
 
@@ -99,10 +105,13 @@ a:hover {
   gap: 20px;
   font-size: 15px;
   font-weight: 500;
+  margin-left: auto;
 }
 
 .nav a {
   color: var(--muted);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .nav a:hover,
@@ -119,6 +128,7 @@ a:hover {
   border-radius: 999px;
   padding: 3px;
   gap: 2px;
+  flex-shrink: 0;
 }
 
 .lang-switch button {
@@ -130,6 +140,7 @@ a:hover {
   padding: 5px 10px;
   border-radius: 999px;
   cursor: pointer;
+  white-space: nowrap;
   transition: background 0.15s ease, color 0.15s ease;
 }
 
@@ -246,6 +257,7 @@ h1 {
 /* Sections */
 section {
   padding: 48px 0;
+  scroll-margin-top: 96px;
 }
 
 .section-head {
@@ -474,23 +486,82 @@ footer {
 }
 
 @media (max-width: 860px) {
+  .topbar-inner {
+    flex-wrap: wrap;
+    min-height: auto;
+    gap: 8px 12px;
+    padding: 10px 0 8px;
+  }
+
+  .brand {
+    font-size: 16.5px;
+  }
+
+  .brand-mark {
+    width: 32px;
+    height: 32px;
+  }
+
+  .lang-switch {
+    margin-left: auto;
+  }
+
+  .nav {
+    order: 3;
+    width: 100%;
+    margin-left: 0;
+    gap: 6px;
+    font-size: 13.5px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding: 2px 0;
+  }
+
+  .nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav a {
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid var(--line);
+  }
+
+  .nav a.active {
+    background: var(--blue-soft);
+    border-color: rgba(26, 109, 255, 0.25);
+    color: var(--blue);
+  }
+
+  section {
+    padding: 36px 0;
+    scroll-margin-top: 112px;
+  }
+
+  .hero {
+    padding: 28px 0 28px;
+  }
+
   .hero-grid,
   .privacy-band {
     grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .privacy-band {
+    padding: 24px;
   }
 
   .grid-4 {
     grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
   }
 
   .grid-3,
   .grid-2 {
     grid-template-columns: 1fr;
-  }
-
-  .nav {
-    gap: 12px;
-    font-size: 14px;
   }
 
   .doc-wrap {

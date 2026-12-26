@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Chặn Đầu Số / Prefix Blocker — Block Spam Calls by Prefix</title>
   <meta name="description" content="Add a prefix like 028, 800, or 0800 to automatically block unwanted calls starting with it. 100% on-device, zero data collection. Chặn cuộc gọi rác theo đầu số." />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
   <header class="topbar">
@@ -24,11 +24,11 @@
         <a href="#man-hinh" data-i18n="nav_screens">Giao diện</a>
         <a href="support.html" data-i18n="nav_support">Hỗ trợ</a>
         <a href="privacy.html" data-i18n="nav_privacy">Quyền riêng tư</a>
-        <div class="lang-switch" role="group" aria-label="Language">
-          <button type="button" data-lang="vi" class="active">VI</button>
-          <button type="button" data-lang="en">EN</button>
-        </div>
       </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="vi" class="active">VI</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
     </div>
   </header>
 
@@ -53,7 +53,7 @@
         </div>
         <div>
           <div class="phone-frame">
-            <img src="assets/screen-home.jpg" alt="Prefix Blocker home screen" />
+            <img src="assets/screen-home.jpg" data-src-vi="assets/screen-home.jpg" data-src-en="assets/en-home.jpg" alt="Prefix Blocker home screen" />
           </div>
         </div>
       </div>
@@ -93,22 +93,22 @@
         </div>
         <div class="grid-4">
           <div class="shot-card">
-            <img src="assets/screen-home.jpg" alt="Block screen" />
+            <img src="assets/screen-home.jpg" data-src-vi="assets/screen-home.jpg" data-src-en="assets/en-home.jpg" alt="Block screen" />
             <strong data-i18n="shot1_title">Màn hình chính</strong>
             <span data-i18n="shot1_sub">Bật/tắt nhanh một chạm</span>
           </div>
           <div class="shot-card">
-            <img src="assets/screen-add.jpg" alt="Add prefix sheet" />
+            <img src="assets/screen-add.jpg" data-src-vi="assets/screen-add.jpg" data-src-en="assets/en-add.jpg" alt="Add prefix sheet" />
             <strong data-i18n="shot2_title">Thêm nhanh</strong>
             <span data-i18n="shot2_sub">Có sẵn gợi ý 15 quốc gia</span>
           </div>
           <div class="shot-card">
-            <img src="assets/screen-history.jpg" alt="Blocked history" />
+            <img src="assets/screen-history.jpg" data-src-vi="assets/screen-history.jpg" data-src-en="assets/en-history.jpg" alt="Blocked history" />
             <strong data-i18n="shot3_title">Đã chặn</strong>
             <span data-i18n="shot3_sub">Xem lại &amp; cho phép gọi lại</span>
           </div>
           <div class="shot-card">
-            <img src="assets/screen-allow.jpg" alt="Allowlist" />
+            <img src="assets/screen-allow.jpg" data-src-vi="assets/screen-allow.jpg" data-src-en="assets/en-allow.jpg" alt="Allowlist" />
             <strong data-i18n="shot4_title">Cho phép</strong>
             <span data-i18n="shot4_sub">Không lỡ số người quen</span>
           </div>
@@ -338,6 +338,9 @@
         document.querySelectorAll("[data-i18n-html]").forEach((el) => {
           const key = el.getAttribute("data-i18n-html");
           if (dict[key] !== undefined) el.innerHTML = dict[key];
+        });
+        document.querySelectorAll("img[data-src-vi][data-src-en]").forEach((img) => {
+          img.src = lang === "en" ? img.getAttribute("data-src-en") : img.getAttribute("data-src-vi");
         });
         const playCta = document.getElementById("play-cta");
         const playLink = document.getElementById("play-link");
