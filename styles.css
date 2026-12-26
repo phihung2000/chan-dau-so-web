@@ -510,8 +510,8 @@ footer {
     order: 3;
     width: 100%;
     margin-left: 0;
-    gap: 6px;
-    font-size: 13.5px;
+    gap: 4px;
+    font-size: 12px;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
@@ -523,10 +523,11 @@ footer {
   }
 
   .nav a {
-    padding: 5px 11px;
+    padding: 5px 8px;
     border-radius: 999px;
-    background: rgba(255, 255, 255, 0.8);
+    background: rgba(255, 255, 255, 0.85);
     border: 1px solid var(--line);
+    text-align: center;
   }
 
   .nav a.active {
